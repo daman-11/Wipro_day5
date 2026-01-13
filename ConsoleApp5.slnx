@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="EH.cs" />
+    <File Path="EhFilters.cs" />
+    <File Path="FileHandling.cs" />
+  </Folder>
+  <Project Path="ConsoleApp5.csproj" />
+</Solution>
